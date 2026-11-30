@@ -1,12 +1,12 @@
 # Astrovia privacy policy
 
-Last updated: October 31, 2026
+Last updated: November 29, 2026
 
 Astrovia has no accounts, no ads, no analytics and no tracking. It doesn't collect any personal data and has no server of its own that stores data about you.
 
 ## Your location
 
-- If you allow it, Astrovia reads your phone's location only while the app is open. It is used on your phone to calculate the sky from where you are.
+- If you allow it, Astrovia reads your phone's location only while the app is open. It is used on your phone to show you the sky as seen from where you are.
 - Astrovia never stores your location on a server, and never sells or shares it for advertising.
 - To find the name of your city, your phone asks its own service (Apple on iPhone, Google on Android).
 - For the cloud forecast, Astrovia sends a rounded position (about 1 km) to Open-Meteo, which answers with the forecast for that area.
@@ -14,7 +14,7 @@ Astrovia has no accounts, no ads, no analytics and no tracking. It doesn't colle
 
 ## Saved on your phone
 
-If you choose a city by hand, it is saved on your phone so it is still there next time. Deleting the app deletes it.
+Astrovia saves a few choices on your phone so they are still there next time: the language you chose, the city you chose by hand (if you did) and the fact that you have already seen the welcome screen. They never leave your phone, and deleting the app deletes them.
 
 ## Services Astrovia connects to
 
@@ -31,6 +31,10 @@ Astrovia collects no personal data from anyone, including children.
 ## Changes
 
 If this policy changes, the new version will be published here with a new date.
+
+## Languages
+
+The app also shows this policy in Spanish, French and Italian. If there is any difference, this English version prevails.
 
 ## Contact
 
